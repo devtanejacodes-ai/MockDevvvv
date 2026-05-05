@@ -1,0 +1,5 @@
+[
+    {"sr_no":"1","name":"carrot", "img":"Images/carrot.jpeg", "price":"Rs.30","description":"An orange carrot"},
+    {"sr_no":"1","name":"tomato", "img":"Images/carrot.jpeg", "price":"Rs.20","description":"A red fresh tomato"},
+    {"sr_no":"1","name":"Vegetable Basket", "img":"Images/vegetables1.jpeg", "price":"Rs.100","description":"A basket full of fresh vegetables"}
+]
